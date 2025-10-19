@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "SPACES - Bookmark Manager",
+  "version": "1.0.0",
+  "description": "Organize your bookmarks into folders like an IDE file tree",
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "Open SPACES"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["sidePanel", "tabs", "storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
